@@ -2,7 +2,7 @@
 
 **Aluno:** Suelen Souza de Castro  
 **Curso:** Desenvolvimento de Software Multiplataforma  
-**Turma:** 4DSM – 4º Sem. 2025
+**Turma:** 4DSM – 1º Sem. 2026
 
 ---
 
